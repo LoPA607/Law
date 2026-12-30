@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", ui-serif, Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Dark black theme palette */
+  --color-slate-50: #0d1117;
+  --color-slate-100: #161b22;
+  --color-slate-200: #21262d;
+  --color-slate-300: #30363d;
+  --color-slate-400: #7d8590;
+  --color-slate-500: #9198a1;
+  --color-slate-600: #b0b8c4;
+  --color-slate-700: #d0d7de;
+  --color-slate-800: #e6edf3;
+  --color-slate-900: #f8fafc;
+
+  /* High-contrast semantic tones on black */
+  --color-emerald-50: #062119;
+  --color-emerald-200: #0f4c3a;
+  --color-emerald-700: #34d399;
+  --color-emerald-800: #6ee7b7;
+  --color-emerald-900: #a7f3d0;
+
+  --color-amber-50: #241a06;
+  --color-amber-100: #332408;
+  --color-amber-200: #5c410d;
+  --color-amber-300: #855c12;
+  --color-amber-700: #fbbf24;
+  --color-amber-900: #fcd34d;
+  --color-amber-950: #fef3c7;
+
+  --color-red-50: #2a0c0e;
+  --color-red-200: #631c22;
+  --color-red-700: #f87171;
+  --color-red-900: #fca5a5;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: var(--font-sans);
+    background-color: #000000;
+    color: #e6edf3;
+    color-scheme: dark;
+  }
+
+  input,
+  select,
+  textarea {
+    background-color: #0d1117;
+    color: #f8fafc;
+    border-color: #30363d;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #7d8590;
+  }
+
+  input:focus,
+  select:focus,
+  textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Subtle dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #273244;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3b82f6;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Override light card surfaces & convert primary accents to crisp blue buttons */
+.bg-white {
+  background-color: #0a0d12 !important;
+}
+
+.bg-\[\#1E3A5F\] {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+.hover\:bg-\[\#162C49\]:hover {
+  background-color: #1d4ed8 !important;
+}
+
+.border-\[\#1E3A5F\] {
+  border-color: #3b82f6 !important;
+}
+
+.hover\:border-\[\#1E3A5F\]:hover {
+  border-color: #60a5fa !important;
+}
+
+.text-\[\#1E3A5F\] {
+  color: #60a5fa !important;
+}
+
+/* Subtle blue accent treatment for interactive buttons & mobile drawer backdrop */
+button.border-slate-200,
+a.border-slate-200 {
+  background-color: #0f172a;
+  border-color: #1e3a8a;
+  color: #dbeafe;
+}
+
+button.border-slate-200:hover,
+a.border-slate-200:hover {
+  background-color: #1e3a8a;
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+
+/* Ensure mobile drawer overlay remains dark and translucent */
+.bg-slate-900\/30 {
+  background-color: rgba(0, 0, 0, 0.72) !important;
+}
+
+.font-legal {
+  font-family: var(--font-serif);
+}
+
+.headline-balance {
+  text-wrap: balance;
+}

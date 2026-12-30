@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaidh-legal"
+version = "0.1.0"
+description = "Mehta & Rao Legal (VAIDH Tasks 1-5) — Python + LangGraph agentic legal research & matter workspace"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = [
+  "langgraph>=0.2.60",
+  "langgraph-checkpoint-sqlite>=2.0.0",
+  "google-genai>=1.0.0",
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "python-dotenv>=1.0.0",
+  "pydantic>=2.7.0",
+]
+
+[project.scripts]
+vaidh-run-all = "run_all:main"
+vaidh-langgraph = "run_langgraph:main"
+
+[tool.setuptools.packages.find]
+include = ["vaidh*"]

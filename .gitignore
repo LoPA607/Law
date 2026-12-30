@@ -1,0 +1,54 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/home/lopamudra/mehta-&-rao-legal/python_vaidh/.env
+
+Full file content failed to load
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/.experiments/
+data/.runtime_state.json
+python_vaidh/data/.experiments/
+/home/lopamudra/mehta-&-rao-legal/python_vaidh/.env
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated data
+data/.experiments/
+data/.runtime_state.json
+python_vaidh/data/.experiments/
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Node
+node_modules/
+dist/
+build/
+coverage/

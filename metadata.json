@@ -1,0 +1,6 @@
+{
+  "name": "Mehta & Rao Legal",
+  "description": "Agentic legal research, matter management, approval governance, and evaluation workspace powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
